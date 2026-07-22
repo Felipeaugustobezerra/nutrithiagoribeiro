@@ -45,7 +45,7 @@ export function TestimonialCard({
           alt={name}
           width={100}
           height={100}
-          className="mx-auto h-40 w-40 rounded- object-cover object-top"
+          className="mx-auto h-40 w-40 rounded-full object-cover object-top"
         />
 
         <strong

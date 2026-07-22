@@ -20,7 +20,7 @@ export function ResultCard({ name, goal, image }: ResultCardProps) {
     >
       {/* IMAGE */}
 
-      <div className="relative h-[500px]">
+      <div className="relative h-[400px]">
         <Image
           src={image}
           alt={name}

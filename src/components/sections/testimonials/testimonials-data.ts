@@ -1,22 +1,25 @@
 export const testimonials = [
   {
-    name: "Carlos Henrique",
-    role: "Bodybuilder",
-    content: "Minha evolução foi absurda depois do acompanhamento.",
-    image: "/image2.png",
-  },
-
-  {
-    name: "Felipe Rocha",
-    role: "Atleta",
-    content: "Estratégia extremamente personalizada e eficiente.",
-    image: "/image1.png",
-  },
-
-  {
-    name: "Thiago Ribeiro",
+    name: "Juliano nascimento",
     role: "Hipertrofia",
-    content: "Nunca tive resultados tão consistentes.",
-    image: "/image3.png",
+    content:
+      " Ser acompanhado pelo Dr Thiago me faz entender que existe alimentos da diversão e nutrição, e dar pra ser feliz com os 2. ",
+    image: "/image/Testimonials1.png",
+  },
+
+  {
+    name: "Bruno Pontes",
+    role: "Emagrecimento",
+    content:
+      " Cheguei desacreditado e encontrei um acompanhamento sério, estratégico e individualizado que me fez mudar  completamente. ",
+    image: "/image/Testimonials2.jpeg",
+  },
+
+  {
+    name: "Ecto Albuquerque",
+    role: "Emagrecimento",
+    content:
+      " Hoje sou a prova de que a mudança é possível. Com orientação profissional, comprometimento e constância recuperei minha saúde e encontrei uma nova forma de viver.",
+    image: "/image/Testimonials3.jpeg",
   },
 ];

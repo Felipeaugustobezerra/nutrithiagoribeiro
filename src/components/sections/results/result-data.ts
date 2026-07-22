@@ -1,19 +1,19 @@
 export const results = [
   {
-    name: "Carlos Silva",
-    goal: "Hipertrofia",
+    name: "Bruno Pontes",
+    goal: "Emagrecimento",
     image: "/image/social1.webp",
   },
 
   {
-    name: "Marcos Lima",
+    name: "Ecto Albuquerque",
     goal: "Emagrecimento",
     image: "/image/social2.webp",
   },
 
   {
-    name: "Felipe Rocha",
-    goal: "Alta Performance",
+    name: "Caio Guilherme",
+    goal: "Emagrecimento",
     image: "/image/social3.webp",
   },
 ];
