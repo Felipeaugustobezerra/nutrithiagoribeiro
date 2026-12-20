@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
+import { ButtonLink } from "@/components/ui/button-link";
 
 import { createWhatsAppLink } from "@/lib/utils/whatsapp";
 
@@ -68,9 +68,15 @@ export function WhatsAppCard() {
       </p>
 
       <div className="mt-10">
-        <a href={whatsappLink} target="_blank" rel="noreferrer">
-          <Button>CHAMAR NO WHATSAPP</Button>
-        </a>
+        <ButtonLink
+          event="click_consultoria"
+          eventSource="contact"
+          href={whatsappLink}
+          target="_blank"
+          rel="noreferrer"
+        >
+          CHAMAR NO WHATSAPP
+        </ButtonLink>
       </div>
     </div>
   );

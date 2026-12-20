@@ -25,8 +25,9 @@ export function ResultCard({ name, goal, image }: ResultCardProps) {
           src={image}
           alt={name}
           fill
+          sizes="(min-width: 1280px) 384px, (min-width: 1024px) calc((100vw - 96px) / 2), (min-width: 768px) calc((100vw - 80px) / 2), calc(100vw - 48px)"
           className="
-            object-fill
+            object-contain
             transition-transform
             duration-700
             group-hover:scale-105

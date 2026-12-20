@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { focusSection } from "@/lib/utils/focus-section";
+import { trackEvent } from "@/lib/analytics";
 
 import { cn } from "@/lib/utils/cn";
 
@@ -24,7 +26,7 @@ export function Navbar() {
         border-b
         border-white/10
 
-        bg-black/60
+        bg-black/80
         backdrop-blur-xl
       "
     >
@@ -56,11 +58,12 @@ export function Navbar() {
         {/* DESKTOP NAVIGATION */}
 
         <nav
+          aria-label="Navegação principal"
           className="
             hidden
             items-center
             gap-8
-            md:flex
+            xl:flex
           
           
           "
@@ -73,7 +76,9 @@ export function Navbar() {
             return (
               <Link
                 key={item.href}
+                aria-current={isActive ? "location" : undefined}
                 href={item.href}
+                onClick={() => focusSection(sectionId)}
                 className={cn(
                   `
                     relative
@@ -119,6 +124,9 @@ export function Navbar() {
           {/* CTA DESKTOP */}
 
           <a
+            onClick={() =>
+              trackEvent("click_consultoria", { source: "desktop_menu" })
+            }
             href="https://wa.me/5581996051733?text=Olá%20Thiago,%20gostaria%20de%20saber%20mais%20sobre%20a%20consultoria."
             target="_blank"
             rel="noreferrer"
@@ -136,7 +144,7 @@ export function Navbar() {
               transition-transform
               hover:scale-105
 
-              md:inline-flex
+              xl:inline-flex
             "
           >
             Consultoria

@@ -2,7 +2,7 @@ import { FadeIn } from "@/components/shared/fade-in";
 
 export function HeroTitle() {
   return (
-    <FadeIn delay={0.2}>
+    <FadeIn immediate>
       <h1
         className="
           max-w-3xl

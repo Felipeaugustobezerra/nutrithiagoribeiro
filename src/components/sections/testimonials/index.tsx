@@ -36,7 +36,13 @@ export function TestimonialsSection() {
   }
 
   return (
-    <section id="testimonials" className="py-20 scroll-mt-32">
+    <section
+      aria-label="Depoimentos"
+      aria-roledescription="carrossel"
+      id="testimonials"
+      tabIndex={-1}
+      className="py-20 scroll-mt-32"
+    >
       <Container>
         <SectionHeader
           eyebrow="Depoimentos"
@@ -55,12 +61,17 @@ export function TestimonialsSection() {
             max-w-4xl
           "
         >
-          <TestimonialCard
-            name={testimonials[activeIndex].name}
-            role={testimonials[activeIndex].role}
-            content={testimonials[activeIndex].content}
-            image={testimonials[activeIndex].image}
-          />
+          <div aria-live="polite" aria-atomic="true">
+            <p className="sr-only">
+              Depoimento {activeIndex + 1} de {testimonials.length}
+            </p>
+            <TestimonialCard
+              name={testimonials[activeIndex].name}
+              role={testimonials[activeIndex].role}
+              content={testimonials[activeIndex].content}
+              image={testimonials[activeIndex].image}
+            />
+          </div>
 
           {/* CONTROLS */}
 
@@ -74,6 +85,8 @@ export function TestimonialsSection() {
             "
           >
             <button
+              type="button"
+              aria-label="Depoimento anterior"
               onClick={handlePreviousTestimonial}
               className="
                 flex
@@ -93,6 +106,8 @@ export function TestimonialsSection() {
             </button>
 
             <button
+              type="button"
+              aria-label="Próximo depoimento"
               onClick={handleNextTestimonial}
               className="
                 flex

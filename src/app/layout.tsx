@@ -49,11 +49,13 @@ export const metadata: Metadata = {
       {
         url: "/og-image.jpg",
 
+        type: "image/jpeg",
+
         width: 1200,
 
         height: 630,
 
-        alt: "Thiago Ribeiro",
+        alt: "Thiago Ribeiro — Nutricionista e Coach Bodybuilder",
       },
     ],
   },
@@ -64,7 +66,12 @@ export const metadata: Metadata = {
 
     description: "Consultoria personalizada para atletas.",
 
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Thiago Ribeiro — Nutricionista e Coach Bodybuilder",
+      },
+    ],
   },
   alternates: {
     canonical: "https://nutrithiagoribeiro.com",
@@ -97,6 +104,7 @@ export default function RootLayout({
         {children}
         <noscript>
           <iframe
+            title="Google Tag Manager"
             src="https://www.googletagmanager.com/ns.html?id=GTM-T2DXNKR3"
             height="0"
             width="0"

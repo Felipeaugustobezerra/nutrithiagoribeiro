@@ -1,0 +1,1992 @@
+{
+  "date": "2026-12-20",
+  "scope": {
+    "engines": [
+      "Chromium 158.0.8127.37",
+      "Playwright WebKit 27.2"
+    ],
+    "viewports": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "functionalViewports": [
+      320,
+      360,
+      390,
+      430,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "voiceOverTested": false,
+    "brandedSafariTested": false,
+    "physicalDevicesTested": false,
+    "analytics": "GTM intercepted; no test analytics sent"
+  },
+  "automated": {
+    "label": "after",
+    "records": [
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 320,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 320,
+        "state": "menu-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 320,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 320,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "width": 320,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "menuTarget44px": true,
+          "menuControlExistsWhenClosed": true,
+          "escapeRestoresFocus": true,
+          "tabEntersMenu": true,
+          "menuLinkFocusesSection": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 390,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 390,
+        "state": "menu-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 390,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 390,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "menuTarget44px": true,
+          "menuControlExistsWhenClosed": true,
+          "escapeRestoresFocus": true,
+          "tabEntersMenu": true,
+          "menuLinkFocusesSection": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 768,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 768,
+        "state": "menu-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 768,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 768,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "menuTarget44px": true,
+          "menuControlExistsWhenClosed": true,
+          "escapeRestoresFocus": true,
+          "tabEntersMenu": true,
+          "menuLinkFocusesSection": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 1440,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#about\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#results\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#method\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#testimonials\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#faq\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#contact\"]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                "div:nth-child(1) > strong"
+              ],
+              [
+                "div:nth-child(1) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".mt-14 > div:nth-child(2) > strong"
+              ],
+              [
+                "div:nth-child(2) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                "div:nth-child(3) > strong"
+              ],
+              [
+                "div:nth-child(3) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 1440,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#about\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#results\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#method\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#testimonials\"]"
+              ],
+              [
+                "a[aria-current=\"location\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#contact\"]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                "div:nth-child(1) > strong"
+              ],
+              [
+                "div:nth-child(1) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".mt-14 > div:nth-child(2) > strong"
+              ],
+              [
+                "div:nth-child(2) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                "div:nth-child(3) > strong"
+              ],
+              [
+                "div:nth-child(3) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "version": "158.0.8127.37",
+        "width": 1440,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#about\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#results\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#method\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#testimonials\"]"
+              ],
+              [
+                "a[aria-current=\"location\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#contact\"]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                "div:nth-child(1) > strong"
+              ],
+              [
+                "div:nth-child(1) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".mt-14 > div:nth-child(2) > strong"
+              ],
+              [
+                "div:nth-child(2) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                "div:nth-child(3) > strong"
+              ],
+              [
+                "div:nth-child(3) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 320,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 320,
+        "state": "menu-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 320,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 320,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 320,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "menuTarget44px": true,
+          "menuControlExistsWhenClosed": true,
+          "escapeRestoresFocus": true,
+          "tabEntersMenu": true,
+          "menuLinkFocusesSection": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 390,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 390,
+        "state": "menu-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 390,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 390,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "menuTarget44px": true,
+          "menuControlExistsWhenClosed": true,
+          "escapeRestoresFocus": true,
+          "tabEntersMenu": true,
+          "menuLinkFocusesSection": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 768,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 768,
+        "state": "menu-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 768,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 768,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                ".p-8.rounded-\\[32px\\].backdrop-blur-xl:nth-child(2) > .text-2xl.font-bold"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 768,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "menuTarget44px": true,
+          "menuControlExistsWhenClosed": true,
+          "escapeRestoresFocus": true,
+          "tabEntersMenu": true,
+          "menuLinkFocusesSection": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 1440,
+        "state": "initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#about\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#results\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#method\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#testimonials\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#faq\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#contact\"]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                "div:nth-child(1) > strong"
+              ],
+              [
+                "div:nth-child(1) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".mt-14 > div:nth-child(2) > strong"
+              ],
+              [
+                "div:nth-child(2) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                "div:nth-child(3) > strong"
+              ],
+              [
+                "div:nth-child(3) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 1440,
+        "state": "faq-open",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#about\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#results\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#method\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#testimonials\"]"
+              ],
+              [
+                "a[aria-current=\"location\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#contact\"]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                "div:nth-child(1) > strong"
+              ],
+              [
+                "div:nth-child(1) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".mt-14 > div:nth-child(2) > strong"
+              ],
+              [
+                "div:nth-child(2) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                "div:nth-child(3) > strong"
+              ],
+              [
+                "div:nth-child(3) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "width": 1440,
+        "state": "testimonial-next",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                "a[href=\"/\"]"
+              ],
+              [
+                "a[href=\"/\"] > .text-\\[\\#72F5C8\\]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#about\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#results\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#method\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#testimonials\"]"
+              ],
+              [
+                "a[aria-current=\"location\"]"
+              ],
+              [
+                ".hover\\:text-white.text-md[href$=\"#contact\"]"
+              ],
+              [
+                ".lg\\:mx-0"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".mt-8.max-w-2xl.text-xl"
+              ],
+              [
+                "a[aria-label=\"Ver resultados\"]"
+              ],
+              [
+                "div:nth-child(1) > strong"
+              ],
+              [
+                "div:nth-child(1) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".mt-14 > div:nth-child(2) > strong"
+              ],
+              [
+                "div:nth-child(2) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                "div:nth-child(3) > strong"
+              ],
+              [
+                "div:nth-child(3) > .mt-2.text-sm.text-zinc-400"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(1) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(2) > .bottom-0.z-10.left-0 > .text-3xl"
+              ],
+              [
+                ".group.overflow-hidden.rounded-\\[32px\\]:nth-child(3) > .bottom-0.z-10.left-0 > .text-3xl"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 1440,
+        "state": "keyboard-review",
+        "checks": {
+          "firstTabIsSkip": true,
+          "skipLinkPresent": true,
+          "noFalseCurrentSectionAtHero": true,
+          "skipVisibleOnFocus": true,
+          "skipFocusesMain": true,
+          "skipBypassesNavigation": true,
+          "completeKeyboardOrderAndVisibleFocus": true,
+          "faqSpaceOpens": true,
+          "faqEnterCloses": true,
+          "carouselChangesAndKeepsFocus": true
+        }
+      }
+    ],
+    "errors": []
+  },
+  "contrastBefore": [
+    {
+      "engine": "chromium",
+      "selector": "h1",
+      "minimumRatio": 5.69,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "main > section:first-of-type p",
+      "minimumRatio": 4.31,
+      "threshold": 4.5,
+      "passesConservativeSample": false,
+      "foreground": [
+        159,
+        159,
+        169
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "a[aria-label=\"Ver resultados\"]",
+      "minimumRatio": 10.8,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "#results .group:nth-child(1) h3",
+      "minimumRatio": 10.72,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "#results .group:nth-child(2) h3",
+      "minimumRatio": 13.62,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "#results .group:nth-child(3) h3",
+      "minimumRatio": 20.75,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "header nav[aria-label=\"Navegação principal\"] a[href=\"#faq\"]",
+      "minimumRatio": 3.5,
+      "threshold": 4.5,
+      "passesConservativeSample": false,
+      "foreground": [
+        159,
+        159,
+        169
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "h1",
+      "minimumRatio": 10.87,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "main > section:first-of-type p",
+      "minimumRatio": 4.26,
+      "threshold": 4.5,
+      "passesConservativeSample": false,
+      "foreground": [
+        159,
+        159,
+        169
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "a[aria-label=\"Ver resultados\"]",
+      "minimumRatio": 11.14,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "#results .group:nth-child(1) h3",
+      "minimumRatio": 10.69,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "#results .group:nth-child(2) h3",
+      "minimumRatio": 13.58,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "#results .group:nth-child(3) h3",
+      "minimumRatio": 20.87,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "header nav[aria-label=\"Navegação principal\"] a[href=\"#faq\"]",
+      "minimumRatio": 2.96,
+      "threshold": 4.5,
+      "passesConservativeSample": false,
+      "foreground": [
+        159,
+        159,
+        169
+      ]
+    }
+  ],
+  "contrastAfter": [
+    {
+      "engine": "chromium",
+      "selector": "h1",
+      "minimumRatio": 5.69,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "main > section:first-of-type p",
+      "minimumRatio": 7.65,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        212,
+        212,
+        216
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "a[aria-label=\"Ver resultados\"]",
+      "minimumRatio": 10.8,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "#results .group:nth-child(1) h3",
+      "minimumRatio": 10.72,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "#results .group:nth-child(2) h3",
+      "minimumRatio": 13.62,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "#results .group:nth-child(3) h3",
+      "minimumRatio": 20.75,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "chromium",
+      "selector": "header nav[aria-label=\"Navegação principal\"] a[href=\"#faq\"]",
+      "minimumRatio": 5.95,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        159,
+        159,
+        169
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "h1",
+      "minimumRatio": 10.87,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "main > section:first-of-type p",
+      "minimumRatio": 7.56,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        212,
+        212,
+        216
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "a[aria-label=\"Ver resultados\"]",
+      "minimumRatio": 11.14,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "#results .group:nth-child(1) h3",
+      "minimumRatio": 10.69,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "#results .group:nth-child(2) h3",
+      "minimumRatio": 13.58,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "#results .group:nth-child(3) h3",
+      "minimumRatio": 20.87,
+      "threshold": 3,
+      "passesConservativeSample": true,
+      "foreground": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "engine": "webkit",
+      "selector": "header nav[aria-label=\"Navegação principal\"] a[href=\"#faq\"]",
+      "minimumRatio": 5.51,
+      "threshold": 4.5,
+      "passesConservativeSample": true,
+      "foreground": [
+        159,
+        159,
+        169
+      ]
+    }
+  ],
+  "limitations": [
+    "Axe contrast checks on gradients/photos remain incomplete; selected 1440px rendered-background samples supplement them.",
+    "WebKit is not branded Safari; no audible screen-reader test was performed.",
+    "Baseline accessibility run was partial: Chromium completed, initial WebKit keyboard assumptions interrupted it."
+  ]
+}

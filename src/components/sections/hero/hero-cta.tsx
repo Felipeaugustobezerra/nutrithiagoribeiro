@@ -1,11 +1,10 @@
 "use client";
 import { FadeIn } from "@/components/shared/fade-in";
-import { Button } from "@/components/ui/button";
-import { trackEvent } from "@/lib/analytics";
+import { ButtonLink } from "@/components/ui/button-link";
 
 export function HeroCTA() {
   return (
-    <FadeIn delay={0.6}>
+    <FadeIn immediate>
       <div
         className="
           mt-10
@@ -13,27 +12,32 @@ export function HeroCTA() {
       grid
 
       grid-cols-2
+      gap-3
 
       max-w-125
         "
       >
-        <a
+        <ButtonLink
           href="https://wa.me/5581996051733?text=Olá%20Thiago,%20gostaria%20de%20saber%20mais%20sobre%20a%20consultoria."
           target="_blank"
           rel="noreferrer"
-          className="w-full"
+          className="min-w-0 px-3 text-sm sm:px-8 sm:text-base"
           aria-label="Solicitar consultoria personalizada"
-          onClick={() => trackEvent("click_consultoria")}
+          event="click_consultoria"
+          eventSource="hero"
         >
-          <Button>CONSULTORIA</Button>
-        </a>
-        <a
+          CONSULTORIA
+        </ButtonLink>
+        <ButtonLink
           href="#results"
-          onClick={() => trackEvent("click_resultados")}
+          className="min-w-0 px-3 text-sm sm:px-8 sm:text-base"
+          event="click_resultados"
+          eventSource="hero"
+          variant="secondary"
           aria-label="Ver resultados"
         >
-          <Button variant="secondary">RESULTADOS</Button>
-        </a>
+          RESULTADOS
+        </ButtonLink>
       </div>
     </FadeIn>
   );

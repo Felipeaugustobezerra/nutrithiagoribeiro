@@ -4,7 +4,7 @@ import { FadeIn } from "@/components/shared/fade-in";
 
 export function HeroImage() {
   return (
-    <FadeIn delay={1}>
+    <FadeIn immediate>
       <div
         className="
           relative
@@ -51,16 +51,17 @@ export function HeroImage() {
           <Image
             src="/image/image2.webp"
             alt="Thiago Ribeiro"
-            width={700}
-            height={900}
-            sizes="(max-width: 1024px) 320px, 700px"
+            width={1254}
+            height={1254}
+            sizes="(min-width: 1280px) 568px, (min-width: 1024px) calc((100vw - 144px) / 2), (min-width: 368px) 320px, calc(100vw - 48px)"
             className="
               h-auto
               w-full
 
               object-cover
             "
-            priority
+            fetchPriority="high"
+            preload
           />
         </div>
       </div>

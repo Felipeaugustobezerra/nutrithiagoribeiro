@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Thiago Ribeiro — Open Graph</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+      }
+      body {
+        color: #fff;
+        background: #050505;
+        font-family: "Times New Roman", Times, serif;
+      }
+      .card {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 448px;
+        align-items: center;
+        gap: 48px;
+        width: 1200px;
+        height: 630px;
+        padding: 52px;
+        background:
+          linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+          linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          ),
+          radial-gradient(
+            ellipse at 68% 58%,
+            rgba(114, 245, 200, 0.22),
+            transparent 68%
+          );
+        background-size:
+          80px 80px,
+          80px 80px,
+          100% 100%;
+      }
+      .brand {
+        margin: 0;
+        font-size: 32px;
+        font-weight: 900;
+        letter-spacing: -1px;
+      }
+      .accent {
+        color: #72f5c8;
+      }
+      .badge {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 8px 18px;
+        border: 1px solid rgba(114, 245, 200, 0.2);
+        border-radius: 999px;
+        background: rgba(114, 245, 200, 0.1);
+        color: #72f5c8;
+        font-size: 20px;
+      }
+      h1 {
+        margin: 22px 0;
+        font-size: 62px;
+        font-weight: 900;
+        line-height: 1.02;
+        letter-spacing: -1.6px;
+      }
+      .description {
+        margin: 0;
+        font-size: 25px;
+        line-height: 1.4;
+        color: #a1a1aa;
+      }
+      .domain {
+        margin: 24px 0 0;
+        font-size: 20px;
+        color: #72f5c8;
+      }
+      .photo {
+        display: block;
+        width: 448px;
+        height: 448px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 40px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="copy">
+        <p class="brand">THIAGO<span class="accent">RIBEIRO</span></p>
+        <span class="badge">Alta Performance</span>
+        <h1>Transforme seu físico em alta performance.</h1>
+        <p class="description">Nutricionista e Coach Bodybuilder</p>
+        <p class="domain">nutrithiagoribeiro.com</p>
+      </div>
+      <img
+        class="photo"
+        src="__PHOTO_DATA_URL__"
+        alt="Thiago Ribeiro"
+        width="448"
+        height="448"
+      />
+    </main>
+  </body>
+</html>

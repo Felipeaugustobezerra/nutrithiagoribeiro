@@ -24,9 +24,15 @@ export function FAQSection() {
   }
 
   return (
-    <section id="faq" className="py-20 scroll-mt-32">
+    <section
+      id="faq"
+      tabIndex={-1}
+      aria-labelledby="faq-title"
+      className="py-20 scroll-mt-32"
+    >
       <Container>
         <SectionHeader
+          titleId="faq-title"
           eyebrow="FAQ"
           title="Perguntas frequentes."
           description="

@@ -8,9 +8,15 @@ import { results } from "./result-data";
 
 export function ResultsSection() {
   return (
-    <section id="results" className="py-20 scroll-mt-30">
+    <section
+      id="results"
+      tabIndex={-1}
+      aria-labelledby="results-title"
+      className="py-20 scroll-mt-30"
+    >
       <Container>
         <SectionHeader
+          titleId="results-title"
           eyebrow="Resultados"
           title="Transformações reais."
           description="
