@@ -2,7 +2,7 @@ import { FadeIn } from "@/components/shared/fade-in";
 
 export function HeroBadge() {
   return (
-    <FadeIn>
+    <FadeIn immediate>
       <span
         className="
           mx-auto

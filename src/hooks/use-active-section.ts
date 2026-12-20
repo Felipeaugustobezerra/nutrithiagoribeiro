@@ -12,16 +12,19 @@ const sections = [
 ];
 
 export function useActiveSection() {
-  const [activeSection, setActiveSection] = useState("about");
+  const [activeSection, setActiveSection] = useState<string | null>(null);
 
   useEffect(() => {
+    const visibleSections = new Set<string>();
     const observer = new IntersectionObserver(
       (entries) => {
-        const visibleSection = entries.find((entry) => entry.isIntersecting);
-
-        if (visibleSection) {
-          setActiveSection(visibleSection.target.id);
-        }
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) visibleSections.add(entry.target.id);
+          else visibleSections.delete(entry.target.id);
+        });
+        setActiveSection(
+          sections.find((id) => visibleSections.has(id)) ?? null,
+        );
       },
       {
         rootMargin: "-20% 0px -60% 0px",

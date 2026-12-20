@@ -4,6 +4,8 @@ export function PersonSchema() {
 
     "@type": "Person",
 
+    "@id": "https://nutrithiagoribeiro.com/#person",
+
     name: "Thiago Ribeiro",
 
     jobTitle: "Nutricionista e Coach Bodybuilder",
@@ -13,9 +15,9 @@ export function PersonSchema() {
 
     url: "https://nutrithiagoribeiro.com",
 
-    image: "https://nutrithiagoribeiro.com/og-image.jpg",
+    image: "https://nutrithiagoribeiro.com/image/image2.webp",
 
-    sameAs: ["https://instagram.com/SEU_INSTAGRAM"],
+    sameAs: ["https://www.instagram.com/thiagom.ribeiro/"],
 
     knowsAbout: [
       "Nutrição Esportiva",
@@ -30,7 +32,7 @@ export function PersonSchema() {
     <script
       type="application/ld+json"
       dangerouslySetInnerHTML={{
-        __html: JSON.stringify(schema),
+        __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
       }}
     />
   );

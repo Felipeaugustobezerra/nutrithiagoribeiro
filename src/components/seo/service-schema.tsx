@@ -2,7 +2,9 @@ export function ServiceSchema() {
   const schema = {
     "@context": "https://schema.org",
 
-    "@type": "ProfessionalService",
+    "@type": "Service",
+
+    "@id": "https://nutrithiagoribeiro.com/#service",
 
     name: "Consultoria Nutricional Thiago Ribeiro",
 
@@ -11,6 +13,7 @@ export function ServiceSchema() {
 
     provider: {
       "@type": "Person",
+      "@id": "https://nutrithiagoribeiro.com/#person",
 
       name: "Thiago Ribeiro",
     },
@@ -30,7 +33,7 @@ export function ServiceSchema() {
     <script
       type="application/ld+json"
       dangerouslySetInnerHTML={{
-        __html: JSON.stringify(schema),
+        __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
       }}
     />
   );

@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-20",
+  "approved": "Manter a aparência serifada atual",
+  "method": "Reduced motion, 390/1440 CSS pixels, Chromium and Playwright WebKit; screenshot viewport pixel comparison, not every section of the site",
+  "results": [
+    {
+      "engine": "chromium",
+      "width": 390,
+      "comparedPixels": 351000,
+      "changedPixels": 0,
+      "geometryUnchanged": true,
+      "before": [
+        {
+          "selector": "html",
+          "family": "Times",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9674.75
+          }
+        },
+        {
+          "selector": "body",
+          "family": "Times",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9674.75
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "Times",
+          "size": "48px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 206,
+            "width": 342,
+            "height": 144
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "Times",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 26,
+            "width": 162.453125,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "Times",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 24,
+            "y": 382,
+            "width": 342,
+            "height": 130
+          }
+        }
+      ],
+      "after": [
+        {
+          "selector": "html",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9674.75
+          }
+        },
+        {
+          "selector": "body",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9674.75
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "48px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 206,
+            "width": 342,
+            "height": 144
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 26,
+            "width": 162.453125,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 24,
+            "y": 382,
+            "width": 342,
+            "height": 130
+          }
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "comparedPixels": 1296000,
+      "changedPixels": 0,
+      "geometryUnchanged": true,
+      "before": [
+        {
+          "selector": "html",
+          "family": "Times",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6385
+          }
+        },
+        {
+          "selector": "body",
+          "family": "Times",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6385
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "Times",
+          "size": "72px",
+          "weight": "900",
+          "rect": {
+            "x": 112,
+            "y": 287.5,
+            "width": 568,
+            "height": 216
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "Times",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 104,
+            "y": 26,
+            "width": 162.453125,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "Times",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 112,
+            "y": 535.5,
+            "width": 568,
+            "height": 65
+          }
+        }
+      ],
+      "after": [
+        {
+          "selector": "html",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6385
+          }
+        },
+        {
+          "selector": "body",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6385
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "72px",
+          "weight": "900",
+          "rect": {
+            "x": 112,
+            "y": 287.5,
+            "width": 568,
+            "height": 216
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 104,
+            "y": 26,
+            "width": 162.453125,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "Times, \"Times New Roman\", serif",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 112,
+            "y": 535.5,
+            "width": 568,
+            "height": 65
+          }
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "comparedPixels": 351000,
+      "changedPixels": 0,
+      "geometryUnchanged": true,
+      "before": [
+        {
+          "selector": "html",
+          "family": "-webkit-standard",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9671.75
+          }
+        },
+        {
+          "selector": "body",
+          "family": "-webkit-standard",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9671.75
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "-webkit-standard",
+          "size": "48px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 206,
+            "width": 342,
+            "height": 144
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "-webkit-standard",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 26,
+            "width": 162.4375,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "-webkit-standard",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 24,
+            "y": 382,
+            "width": 342,
+            "height": 130
+          }
+        }
+      ],
+      "after": [
+        {
+          "selector": "html",
+          "family": "Times, Times New Roman, serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9671.75
+          }
+        },
+        {
+          "selector": "body",
+          "family": "Times, Times New Roman, serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 9671.75
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "Times, Times New Roman, serif",
+          "size": "48px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 206,
+            "width": 342,
+            "height": 144
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "Times, Times New Roman, serif",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 24,
+            "y": 26,
+            "width": 162.4375,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "Times, Times New Roman, serif",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 24,
+            "y": 382,
+            "width": 342,
+            "height": 130
+          }
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "comparedPixels": 1296000,
+      "changedPixels": 0,
+      "geometryUnchanged": true,
+      "before": [
+        {
+          "selector": "html",
+          "family": "-webkit-standard",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6382
+          }
+        },
+        {
+          "selector": "body",
+          "family": "-webkit-standard",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6382
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "-webkit-standard",
+          "size": "72px",
+          "weight": "900",
+          "rect": {
+            "x": 112,
+            "y": 287.5,
+            "width": 568,
+            "height": 216
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "-webkit-standard",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 104,
+            "y": 26,
+            "width": 162.4375,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "-webkit-standard",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 112,
+            "y": 535.5,
+            "width": 568,
+            "height": 65
+          }
+        }
+      ],
+      "after": [
+        {
+          "selector": "html",
+          "family": "Times, Times New Roman, serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6382
+          }
+        },
+        {
+          "selector": "body",
+          "family": "Times, Times New Roman, serif",
+          "size": "16px",
+          "weight": "400",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 6382
+          }
+        },
+        {
+          "selector": "h1",
+          "family": "Times, Times New Roman, serif",
+          "size": "72px",
+          "weight": "900",
+          "rect": {
+            "x": 112,
+            "y": 287.5,
+            "width": 568,
+            "height": 216
+          }
+        },
+        {
+          "selector": "header a[href=\"/\"]",
+          "family": "Times, Times New Roman, serif",
+          "size": "20px",
+          "weight": "900",
+          "rect": {
+            "x": 104,
+            "y": 26,
+            "width": 162.4375,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main > section:first-of-type p",
+          "family": "Times, Times New Roman, serif",
+          "size": "20px",
+          "weight": "400",
+          "rect": {
+            "x": 112,
+            "y": 535.5,
+            "width": 568,
+            "height": 65
+          }
+        }
+      ]
+    }
+  ]
+}

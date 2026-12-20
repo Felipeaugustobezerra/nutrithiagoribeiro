@@ -1,3 +1,4 @@
+import { SkipLink } from "@/components/shared/skip-link";
 import { Footer } from "@/components/layout/footer";
 
 import { Navbar } from "@/components/layout/navbar";
@@ -20,9 +21,10 @@ import { FloatingWhatsApp } from "@/components/shared/floatingwhatsapp";
 export default function HomePage() {
   return (
     <>
+      <SkipLink />
       <Navbar />
 
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <HeroSection />
 
         <AboutSection />

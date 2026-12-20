@@ -6,9 +6,15 @@ import { WhatsAppCard } from "./whatsapp-card";
 
 export function ContactSection() {
   return (
-    <section id="contact" className="py-20 scroll-mt-32">
+    <section
+      id="contact"
+      tabIndex={-1}
+      aria-labelledby="contact-title"
+      className="py-20 scroll-mt-32"
+    >
       <Container>
         <SectionHeader
+          titleId="contact-title"
           eyebrow="Contato"
           title="Comece sua transformação."
           description="

@@ -1,5 +1,6 @@
 interface SectionHeaderProps {
   eyebrow?: string;
+  titleId?: string;
 
   title: string;
 
@@ -10,6 +11,7 @@ interface SectionHeaderProps {
 
 export function SectionHeader({
   eyebrow,
+  titleId,
   title,
   description,
   centered = false,
@@ -38,6 +40,7 @@ export function SectionHeader({
       )}
 
       <h2
+        id={titleId}
         className="
           text-4xl
           font-black

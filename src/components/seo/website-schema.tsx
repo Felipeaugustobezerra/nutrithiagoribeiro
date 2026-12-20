@@ -4,6 +4,8 @@ export function WebsiteSchema() {
 
     "@type": "WebSite",
 
+    "@id": "https://nutrithiagoribeiro.com/#website",
+
     name: "Thiago Ribeiro",
 
     url: "https://nutrithiagoribeiro.com",
@@ -13,6 +15,7 @@ export function WebsiteSchema() {
 
     publisher: {
       "@type": "Person",
+      "@id": "https://nutrithiagoribeiro.com/#person",
 
       name: "Thiago Ribeiro",
     },
@@ -24,7 +27,7 @@ export function WebsiteSchema() {
     <script
       type="application/ld+json"
       dangerouslySetInnerHTML={{
-        __html: JSON.stringify(schema),
+        __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
       }}
     />
   );

@@ -8,9 +8,15 @@ import { aboutItems } from "./about-data";
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-20 scroll-mt-30">
+    <section
+      id="about"
+      tabIndex={-1}
+      aria-labelledby="about-title"
+      className="py-20 scroll-mt-30"
+    >
       <Container>
         <SectionHeader
+          titleId="about-title"
           eyebrow="Sobre Thiago Ribeiro"
           title="Mais de 7 anos transformando vidas através da nutrição e performance."
           description="Nutricionista e Coach Bodybuilding especializado em alta performance,

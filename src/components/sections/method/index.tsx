@@ -8,9 +8,15 @@ import { methodSteps } from "./method-data";
 
 export function MethodSection() {
   return (
-    <section id="method" className="py-20 scroll-mt-32">
+    <section
+      id="method"
+      tabIndex={-1}
+      aria-labelledby="method-title"
+      className="py-20 scroll-mt-32"
+    >
       <Container>
         <SectionHeader
+          titleId="method-title"
           eyebrow="Método"
           title="Uma estratégia construída para evolução real."
           description="

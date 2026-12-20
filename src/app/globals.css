@@ -7,9 +7,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-sans);
+  --font-serif: var(--brand-font-serif);
+  --font-heading: var(--brand-font-serif);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -49,6 +48,7 @@
 }
 
 :root {
+  --brand-font-serif: Times, "Times New Roman", serif;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
@@ -125,11 +125,45 @@
     @apply bg-background text-foreground;
   }
   html {
-    @apply font-sans;
+    @apply font-serif;
   }
 }
 body {
   background: #050505;
 
   color: white;
+}
+
+/* Keep focus visible for keyboard navigation across every interactive element. */
+:where(a, button, input, textarea):focus-visible {
+  outline: 2px solid #72f5c8;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .fade-in {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* The bypass link becomes visible on keyboard focus without moving page content. */
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 100;
+  transform: translateY(calc(-100% - 1rem));
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+:where(main, section)[tabindex="-1"]:focus-visible {
+  outline: 2px solid #72f5c8;
+  outline-offset: -2px;
 }

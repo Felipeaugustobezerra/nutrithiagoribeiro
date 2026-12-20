@@ -13,7 +13,8 @@ export function FloatingWhatsApp() {
       setIsVisible(window.scrollY > 400);
     }
 
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
@@ -26,10 +27,13 @@ export function FloatingWhatsApp() {
 
   return (
     <a
+      onClick={() =>
+        trackEvent("click_consultoria_floating_button", { source: "floating" })
+      }
       href="https://wa.me/5581996051733?text=Olá%20Thiago,%20gostaria%20de%20saber%20mais%20sobre%20a%20consultoria."
       target="_blank"
       rel="noreferrer"
-      aria-label="WhatsApp"
+      aria-label="Fale com Thiago pelo WhatsApp"
       className="
         fixed
         bottom-6
@@ -62,8 +66,7 @@ export function FloatingWhatsApp() {
 
       {/* BUTTON */}
 
-      <button
-        onClick={() => trackEvent("click_consultoria_floating_button")}
+      <span
         className="
           flex
           h-16
@@ -91,7 +94,7 @@ export function FloatingWhatsApp() {
             text-white
           "
         />
-      </button>
+      </span>
     </a>
   );
 }

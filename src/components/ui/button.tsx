@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils/cn";
+import { buttonStyles } from "./button-styles";
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary";
@@ -15,40 +15,10 @@ export function Button({
 }: ButtonProps) {
   return (
     <button
-      className={cn(
-        `
-          inline-flex
-          items-center
-          justify-center
-          rounded-full
-          px-8
-          py-4
-          font-semibold
-          transition-all
-          duration-300
-          cursor-pointer
-          disabled:cursor-not-allowed
-          disabled:opacity-50
-        `,
-
-        variant === "primary" &&
-          `
-            bg-[#72F5C8]
-            text-black
-          `,
-
-        variant === "secondary" &&
-          `
-            border
-            border-white/10
-            bg-white/5
-            text-white
-          `,
-
-        className,
-      )}
-      disabled={isLoading}
+      className={buttonStyles(variant, className)}
       {...props}
+      disabled={isLoading || props.disabled}
+      aria-busy={isLoading || undefined}
     >
       {isLoading ? "Carregando..." : children}
     </button>

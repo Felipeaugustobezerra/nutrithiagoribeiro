@@ -61,7 +61,7 @@ export function HeroSection() {
 
             items-center
 
-            gap-20
+            gap-x-20
 
             lg:grid-cols-2
           "
@@ -74,20 +74,14 @@ export function HeroSection() {
             <HeroDescription />
 
             <HeroCTA />
-
-            {/* MOBILE IMAGE */}
-
-            <div className="lg:hidden">
-              <HeroImage />
-            </div>
-
-            <HeroStats />
           </div>
 
-          {/* DESKTOP IMAGE */}
-
-          <div className="hidden lg:block">
+          <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2">
             <HeroImage />
+          </div>
+
+          <div className="lg:col-start-1 lg:row-start-2">
+            <HeroStats />
           </div>
         </div>
       </Container>

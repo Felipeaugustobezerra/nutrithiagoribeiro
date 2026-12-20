@@ -43,8 +43,8 @@ export function TestimonialCard({
         <Image
           src={image}
           alt={name}
-          width={100}
-          height={100}
+          width={160}
+          height={160}
           className="mx-auto h-40 w-40 rounded-full object-cover object-top"
         />
 
