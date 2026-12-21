@@ -2,6 +2,12 @@ name: Deploy Hostinger
 
 on:
   workflow_dispatch:
+    inputs:
+      allow_plain_ftp:
+        description: 'Autorizar FTP sem criptografia para esta execução'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -45,7 +51,7 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
+          protocol: ${{ inputs.allow_plain_ftp && 'ftp' || 'ftps' }}
           security: strict
           port: ${{ secrets.FTP_PORT }}
           local-dir: ./out/
