@@ -238,3 +238,22 @@ Felipe autorizou publicar esta versão para avaliar visualmente e continuar as a
 TypeScript, ESLint e build locais passaram novamente. O workflow foi ajustado para excluir `.htaccess` e `.DS_Store`, preservar as exclusões padrão e validar o certificado em FTPS (`security: strict`). A configuração atual da Hostinger não será sobrescrita. A conexão estrita ainda precisa ser confirmada no deploy real; não haverá fallback para transporte sem validação.
 
 O repositório é público. Um link privado antigo da biblioteca ChatGPT foi removido da documentação antes do envio. O plano e as proteções estão em `docs/publication.md`. A publicação ainda não foi declarada bem-sucedida; resultado remoto será acrescentado após verificação.
+
+
+## Continuação da etapa 8 — integração concluída, publicação bloqueada por FTPS
+
+As alterações foram integradas pela PR #1 no commit `2dd43f8a8b3aa963e5dbe80c75888e7c4aac3db4`, após CI aprovado. O deploy manual `50666826208` passou nos checks de TypeScript, ESLint, dependências, build, Chromium/WebKit e acessibilidade, mas falhou na transferência. Primeira tentativa: timeout; segunda: `ERR_TLS_CERT_ALTNAME_INVALID`, pois o IP configurado não corresponde ao certificado FTPS. Não foi reduzida a segurança da conexão.
+
+Produção segue respondendo HTTP 200 com a versão anterior (Last-Modified de 27/07/2026 e sem o novo skip link). Próximo passo: obter o hostname FTPS oficial da Hostinger, corrigir `FTP_SERVER`, repetir o deploy autorizado e validar o domínio com analytics bloqueado. Detalhes e links em [publication.md](publication.md). Não houve teste funcional da nova versão em produção, pois ela ainda não foi publicada.
+
+
+### Continuação — endereço FTP da captura verificado
+
+O endereço `nutrithiagoribeiro.com:21` responde, mas falha na validação FTPS: o certificado cobre `*.hstgr.io`/`hstgr.io`, não o domínio do site. DNS reverso indisponível. Testes realizados sem autenticação; nenhum secret alterado, nenhum deploy adicional. Falta o hostname FTPS específico da Hostinger. Detalhes em [publication.md](publication.md).
+
+
+### Exceção de transporte autorizada pelo usuário
+
+Após receber a explicação de que FTP simples transmite credenciais sem criptografia, Felipe solicitou explicitamente tentar FTP pelo GitHub Actions. O workflow recebeu o input booleano `allow_plain_ftp`, padrão `false`: FTPS estrito continua sendo o padrão; somente uma execução manual com esse input ativado usa FTP. Isso limita a exceção à execução autorizada, sem tornar FTP simples o padrão de futuras publicações.
+
+Mantidos secrets existentes, destino, exclusão de `.htaccess`, validações antes da transferência e ausência de limpeza geral. Nenhum valor de credencial foi consultado ou registrado. A criptografia HTTPS do site público é independente do transporte de deploy. O resultado desta tentativa será acrescentado após o workflow e a verificação pública.

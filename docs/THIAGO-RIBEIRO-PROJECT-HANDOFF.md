@@ -308,3 +308,11 @@ Felipe autorizou publicar a versão desta auditoria para visualizar as alteraç�
 Preparação e sequência registradas em [publication.md](publication.md). O `.htaccess` da Hostinger será preservado por exclusão explícita no FTP; a configuração local de headers não deve ser apresentada como aplicada em produção. Transporte FTPS com validação estrita do certificado. O link privado histórico da biblioteca ChatGPT foi omitido deste handoff antes do envio ao repositório público.
 
 Versão anterior identificada: `c91680b7592ff2474b3a7d748e8a806f4bb2caaf`, último workflow de deploy bem-sucedido `30305148688`. O resultado efetivo da publicação será registrado no DEVLOG após os checks e o deploy, sem antecipar sucesso.
+
+
+### Resultado efetivo da integração e tentativa de deploy
+
+PR #1 integrada após CI aprovado; master em `2dd43f8a8b3aa963e5dbe80c75888e7c4aac3db4`. O deploy `50666826208` passou nos testes, mas não concluiu a transferência: timeout na primeira tentativa e certificado FTPS incompatível com o IP configurado na segunda (`ERR_TLS_CERT_ALTNAME_INVALID`). Produção continua na versão anterior. Não desabilitar TLS estrito; obter o hostname oficial da Hostinger e atualizar `FTP_SERVER` antes de tentar novamente. Evidências, links e próximos passos em [publication.md](publication.md).
+
+
+Felipe autorizou explicitamente uma tentativa por FTP simples no GitHub Actions, após esclarecimento sobre a exposição das credenciais no transporte. Input manual `allow_plain_ftp` permite a exceção por execução; padrão continua FTPS estrito. Ver sequência e resultados em [publication.md](publication.md).
